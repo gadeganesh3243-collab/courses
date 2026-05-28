@@ -1342,8 +1342,9 @@ footer {
 
 .footer-bottom-content {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
+  text-align: center;
 }
 
 .copyright {
@@ -1513,14 +1514,14 @@ footer {
   z-index: 9999;
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   background-color: #25d366;
   color: var(--white);
-  padding: 12px 20px;
+  padding: 10px 18px;
   border-radius: 30px;
   box-shadow: 0 6px 20px rgba(37, 211, 102, 0.3);
   font-weight: 700;
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   cursor: pointer;
   transition: var(--transition);
 }
@@ -1528,10 +1529,11 @@ footer {
 .whatsapp-widget:hover {
   transform: translateY(-4px) scale(1.03);
   box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+  border-radius: 30px;
 }
 
 .whatsapp-icon {
-  font-size: 1.4rem;
+  font-size: 1.15rem;
 }
 
 /* Toast Notifications */
