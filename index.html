@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GK Edu Tech - Training Minds, Transforming Futures</title>
+  <!-- SEO Metadata -->
+  <meta name="description" content="Welcome to GK Edu Tech Learning Hub, where we design your future with cutting-edge online and offline IT education, corporate training, and campus placement drives.">
+  <meta name="keywords" content="GK Edu Tech, GK Edu Tech, Coding training, software developer programs, corporate training, placement training">
+  <meta name="robots" content="index, follow">
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpg" href="assets/logo.jpg">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome Icon CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Sticky Header & Navigation -->
+  <header id="site-header">
+    <div class="container">
+      <nav class="navbar" id="navbar-menu">
+        <a href="#" class="logo-container nav-link-trigger" data-target="home">
+          <img src="assets/logo.jpg" alt="GK Edu Tech Logo" class="logo-img">
+          <span class="logo-text">GK Edu Tech</span>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <ul class="nav-links">
+          <li><a href="#" class="nav-link-trigger active" data-target="home">Home</a></li>
+          <li><a href="#" class="nav-link-trigger" data-target="about">About Us</a></li>
+          <li class="dropdown">
+            <a href="#" class="dropdown-trigger">Programs <i class="fa-solid fa-chevron-down" style="font-size: 0.75rem; margin-left: 3px;"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="#" class="nav-link-trigger" data-target="company-training">Company Specific Training</a></li>
+              <li><a href="#" class="nav-link-trigger" data-target="campus-training">Campus Recruitment Training</a></li>
+            </ul>
+          </li>
+          <li><a href="#" class="nav-link-trigger" data-target="courses">Courses</a></li>
+          <li><a href="#" class="nav-link-trigger" data-target="contact">Get In Touch!</a></li>
+        </ul>
+
+        <!-- Right Side Nav Actions -->
+        <div class="nav-actions">
+          <button class="search-btn nav-link-trigger" data-target="courses" title="Search Courses">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Burger Menu Toggle -->
+        <button class="mobile-toggle" id="mobile-menu-toggle" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== VIEW: HOME ==================== -->
+  <div id="home-view" class="view-section view-active">
+    
+    <!-- Hero Slider -->
+    <section class="hero-slider">
+      <!-- Slide 1 -->
+      <div class="slide active">
+        <div class="slide-bg" style="background-image: url('assets/hero1.png');"></div>
+        <div class="container">
+          <div class="slide-content">
+            <h2>Accelerate Your <span style="color: var(--accent);">IT Skill Set</span></h2>
+            <p>Master programming languages, data structures, and dynamic algorithm solving with industry experts and achieve your career goals.</p>
+            <div class="slide-actions">
+              <a href="#" class="btn btn-accent nav-link-trigger" data-target="courses">Explore Courses</a>
+              <a href="#" class="btn btn-outline nav-link-trigger" data-target="contact">Enquire Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="slide">
+        <div class="slide-bg" style="background-image: url('assets/hero2.png');"></div>
+        <div class="container">
+          <div class="slide-content">
+            <h2>We Design <span style="color: var(--accent);">Your Future!</span></h2>
+            <p>Empowering collegiate institutions and business corporations through customized, state-of-the-art syllabus modules and boot camps.</p>
+            <div class="slide-actions">
+              <a href="#" class="btn btn-accent nav-link-trigger" data-target="about">Know About Us</a>
+              <a href="#" class="btn btn-outline nav-link-trigger" data-target="company-training">Corporate Training</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slider Indicators -->
+      <div class="slider-dots">
+        <span class="dot active" data-slide="0"></span>
+        <span class="dot" data-slide="1"></span>
+      </div>
+    </section>
+
+    <!-- Services / Features Grid -->
+    <section class="container" style="margin-bottom: 80px;">
+      <div class="services-grid">
+        <!-- Card 1 -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+          <h3>Technical Skills</h3>
+          <p>Master coding languages, data structures, dynamic database modeling, and technical engineering paradigms.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-certificate"></i></div>
+          <h3>Certifications</h3>
+          <p>Get recognized by global tech companies using our standard curriculum preparation modules.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-building-user"></i></div>
+          <h3>Corporate Training</h3>
+          <p>Provide customized curriculum solutions to train, upskill, and prepare employees for growth.</p>
+        </div>
+        <!-- Card 4 -->
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <h3>Workshops</h3>
+          <p>Participate in quick-paced, comprehensive coding boot camps and coding challenge workshops.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses Carousel Showcase -->
+    <section class="section-padding" style="background-color: var(--light);">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title">Popular Courses</h2>
+          <p class="section-desc">Unlock advanced IT knowledge and boost your problem-solving speeds. Enroll in one of our expert-designed courses today.</p>
+        </div>
+
+        <div class="courses-container">
+          <div class="courses-track" id="featured-courses-track">
+            <!-- Courses populated dynamically via JavaScript -->
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Promo Section -->
+    <section class="promo-section" style="background-image: url('assets/countdown.png');">
+      <div class="container" style="position: relative; z-index: 2; text-align: center;">
+        <div class="promo-content-centered" style="max-width: 800px; margin: 0 auto;">
+          <h2>A Proven Program to make you a <span style="color: var(--accent);">Software Developer</span></h2>
+          <p style="font-size: 1.25rem; color: rgba(255, 255, 255, 0.85); margin-bottom: 40px; margin-top: 15px; font-weight: 300;">Transform your career with specialized algorithms and coding training from GK Edu Tech.</p>
+          <a href="#" class="btn btn-accent nav-link-trigger" data-target="contact">Reserve Your Seat Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Path Categories -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title">Course Pathways</h2>
+          <p class="section-desc">We structure our curriculum path to guide you step-by-step from foundational coding rules to job-ready programming algorithms.</p>
+        </div>
+
+        <div class="categories-grid">
+          <!-- Pathway 1 -->
+          <div class="category-card nav-link-trigger" data-target="courses" data-filter="Coding Basics" style="cursor: pointer;">
+            <div class="category-overlay">
+              <h3>Coding Basics</h3>
+              <span>10 Courses</span>
+            </div>
+          </div>
+          <!-- Pathway 2 -->
+          <div class="category-card nav-link-trigger" data-target="courses" data-filter="Adv Coding" style="cursor: pointer;">
+            <div class="category-overlay">
+              <h3>Adv Coding</h3>
+              <span>9 Courses</span>
+            </div>
+          </div>
+          <!-- Pathway 3 -->
+          <div class="category-card nav-link-trigger" data-target="courses" data-filter="Programmer" style="cursor: pointer;">
+            <div class="category-overlay">
+              <h3>Programmer</h3>
+              <span>10 Courses</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ==================== VIEW: ABOUT US ==================== -->
+  <div id="about-view" class="view-section">
+    <section class="about-hero">
+      <div class="container">
+        <h2>About GK Edu Tech</h2>
+        <p>Training Minds, Transforming Futures</p>
+      </div>
+    </section>
+
+    <section class="section-padding">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-story">
+            <h3>Who We Are</h3>
+            <p>At GK Edu Tech, we believe that education is not just about learning code; it's about building logical critical-thinking skills that help individuals solve complex corporate challenges.</p>
+            <p>We work directly with colleges and business organizations to craft customized courses and placement boot camps. From foundations in programming syntax to complex data structure designs and algorithms, we guide our students through clear, hands-on learning paths.</p>
+            <p>Our training centers feature modern lab tools and certified instructors who design real-world problem sets to make every candidate job-ready.</p>
+          </div>
+          
+          <div class="about-stats" id="stats-container">
+            <div class="stat-box">
+              <div class="stat-num" data-val="29">0</div>
+              <div class="stat-label">Total Courses</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num" data-val="6000">0</div>
+              <div class="stat-label">Students Trained</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num" data-val="90">0</div>
+              <div class="stat-label">Placement %</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num" data-val="15">0</div>
+              <div class="stat-label">Expert Mentors</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="section-padding" style="background-color: var(--light);">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title">Our Core Values</h2>
+          <p class="section-desc">These fundamentals guide how we teach, build projects, and mentor candidates every day.</p>
+        </div>
+
+        <div class="values-grid">
+          <div class="value-card">
+            <h4><i class="fa-solid fa-lightbulb"></i> Innovation</h4>
+            <p>Continuously upgrading our training syllabus to match state-of-the-art tech developments and software releases.</p>
+          </div>
+          <div class="value-card">
+            <h4><i class="fa-solid fa-handshake"></i> Integrity</h4>
+            <p>Ensuring transparency in student performance reporting and keeping realistic corporate standards in all syllabus modules.</p>
+          </div>
+          <div class="value-card">
+            <h4><i class="fa-solid fa-graduation-cap"></i> Student Success</h4>
+            <p>Going beyond the classroom to provide resumes reviews, placement mock drives, and interview advice.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==================== VIEW: PROGRAM - COMPANY TRAINING ==================== -->
+  <div id="company-training-view" class="view-section">
+    <section class="program-hero">
+      <div class="container">
+        <h2>Company Specific Training</h2>
+        <p>Empower Your Workforce with Curated Technology Skills</p>
+      </div>
+    </section>
+
+    <section class="section-padding">
+      <div class="container">
+        <div class="program-content">
+          <div class="program-image">
+            <img src="assets/hero2.png" alt="Corporate training room">
+          </div>
+          <div class="program-details">
+            <h3>Custom Technical Upgrades</h3>
+            <p>In a rapidly changing corporate tech ecosystem, staying competitive requires constant upskilling. GK Edu Tech works with tech firms and businesses to evaluate skill sets and design custom boot camps.</p>
+            <p>Whether your team needs training in Cloud Architecture, Cyber Security, Full-Stack Web Systems, or Data Science Libraries, our experts configure the training to match your tech stack and workflows.</p>
+            
+            <div class="program-features">
+              <div class="feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <div>
+                  <h4>Tailored Syllabus</h4>
+                  <p>Content designed around your project requirements.</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <div>
+                  <h4>Flexible Timing</h4>
+                  <p>Part-time, weekend, or immersive weekday boot camps.</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <div>
+                  <h4>Performance Reports</h4>
+                  <p>Track developer progress through coding tests.</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <div>
+                  <h4>Expert Coaches</h4>
+                  <p>Coached by veteran software engineers.</p>
+                </div>
+              </div>
+            </div>
+            
+            <a href="#" class="btn btn-primary nav-link-trigger" data-target="contact" style="margin-top: 30px;">Request Corporate Quote</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==================== VIEW: PROGRAM - CAMPUS TRAINING ==================== -->
+  <div id="campus-training-view" class="view-section">
+    <section class="program-hero">
+      <div class="container">
+        <h2>Campus Recruitment Training</h2>
+        <p>Bridge the Gap Between Academics and IT Placements</p>
+      </div>
+    </section>
+
+    <section class="section-padding">
+      <div class="container">
+        <div class="program-content">
+          <div class="program-details">
+            <h3>Make Your Students Placement-Ready</h3>
+            <p>Colleges want their students to succeed in campus placement drives, but academic books don't always align with modern coding challenges (e.g. hackathons, dynamic coding assessments). GK Edu Tech brings placement modules directly to college campuses.</p>
+            <p>We train students in quantitative aptitude, logical thinking, resume drafting, and comprehensive coding paradigms like Dynamic Programming, Greedy Methods, and Data Structure Designs.</p>
+            
+            <div class="program-features">
+              <div class="feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <div>
+                  <h4>Aptitude Practice</h4>
+                  <p>Comprehensive quantitative & verbal prep.</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <div>
+                  <h4>Mock Coding Tests</h4>
+                  <p>Assessments mapped to top hiring portals.</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <div>
+                  <h4>Interview Panels</h4>
+                  <p>Simulated technical and HR coding rounds.</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <div>
+                  <h4>Resume Workshops</h4>
+                  <p>Guide students to build modern portfolios.</p>
+                </div>
+              </div>
+            </div>
+
+            <a href="#" class="btn btn-primary nav-link-trigger" data-target="contact" style="margin-top: 30px;">Request Campus Training Proposal</a>
+          </div>
+          <div class="program-image">
+            <img src="assets/hero1.png" alt="Campus training seminar">
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==================== VIEW: COURSES ==================== -->
+  <div id="courses-view" class="view-section">
+    <section class="courses-hero">
+      <div class="container">
+        <div class="courses-header-content">
+          <div>
+            <h2>Explore Courses</h2>
+            <p style="color: rgba(255,255,255,0.8); margin-top: 5px;">Expand your skillset with our curated list of technical courses</p>
+          </div>
+          <div class="search-box">
+            <input type="text" id="courses-search-input" placeholder="Search courses...">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding">
+      <div class="container">
+        
+        <!-- Filter Tabs -->
+        <div class="filter-controls">
+          <button class="filter-btn active" data-filter="All">All Courses</button>
+          <button class="filter-btn" data-filter="Coding Basics">Coding Basics</button>
+          <button class="filter-btn" data-filter="Adv Coding">Adv Coding</button>
+          <button class="filter-btn" data-filter="Programmer">Programmer</button>
+        </div>
+
+        <!-- Course Cards Grid -->
+        <div class="courses-grid" id="all-courses-grid">
+          <!-- Populated dynamically via JavaScript -->
+        </div>
+
+      </div>
+    </section>
+  </div>
+
+  <!-- ==================== VIEW: CONTACT ==================== -->
+  <div id="contact-view" class="view-section">
+    <section class="contact-hero">
+      <div class="container">
+        <h2>Get in Touch!</h2>
+        <p>Have questions? We are here to transform your future career.</p>
+      </div>
+    </section>
+
+    <section class="section-padding">
+      <div class="container">
+        <div class="contact-grid" style="grid-template-columns: 1fr; max-width: 500px; margin: 0 auto;">
+          
+          <!-- Contact Details Column (No address/map) -->
+          <div class="contact-info-wrapper" style="justify-content: center; gap: 30px;">
+            <div class="info-card" style="background: var(--light); padding: 30px; border-radius: 8px; border: 1px solid var(--border); box-shadow: var(--shadow);">
+              <div class="info-icon" style="background: var(--primary); color: var(--white);"><i class="fa-solid fa-phone"></i></div>
+              <div class="info-content">
+                <h4>Contact Number</h4>
+                <p style="margin-top: 5px;">Tel.: <a href="tel:9771231999" style="font-weight: 700; color: var(--primary); font-size: 1.15rem;">+91 9771231999</a></p>
+              </div>
+            </div>
+
+            <div class="info-card" style="background: var(--light); padding: 30px; border-radius: 8px; border: 1px solid var(--border); box-shadow: var(--shadow);">
+              <div class="info-icon" style="background: var(--primary); color: var(--white);"><i class="fa-solid fa-envelope"></i></div>
+              <div class="info-content">
+                <h4>Email Enquiry</h4>
+                <p style="margin-top: 5px;"><a href="mailto:hr@gkedutech.in" style="font-weight: 700; color: var(--primary); font-size: 1.15rem;">hr@gkedutech.in</a></p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==================== GLOBAL FOOTER ==================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        
+        <!-- Col 1: Logo & Brief -->
+        <div class="footer-col">
+          <div class="footer-logo">
+            <img src="assets/logo.jpg" alt="Footer Logo">
+            <span class="footer-logo-text">GK Edu Tech</span>
+          </div>
+          <p>We train minds and transform futures with cutting-edge IT skill set upgrades. Get placement-ready today.</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.twitter.com/" target="_blank" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#" class="nav-link-trigger" data-target="home">Home</a></li>
+            <li><a href="#" class="nav-link-trigger" data-target="about">About Us</a></li>
+            <li><a href="#" class="nav-link-trigger" data-target="courses">Courses</a></li>
+            <li><a href="#" class="nav-link-trigger" data-target="contact">Get in Touch</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Programs -->
+        <div class="footer-col">
+          <h3>Programs</h3>
+          <ul class="footer-links">
+            <li><a href="#" class="nav-link-trigger" data-target="company-training">Company Training</a></li>
+            <li><a href="#" class="nav-link-trigger" data-target="campus-training">Campus Placement CRT</a></li>
+            <li><a href="#" class="nav-link-trigger" data-target="courses" data-filter="Coding Basics">Coding Basics</a></li>
+            <li><a href="#" class="nav-link-trigger" data-target="courses" data-filter="Adv Coding">Advanced Algorithms</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contacts (No address) -->
+        <div class="footer-col">
+          <h3>Contact Info</h3>
+          <ul class="footer-contact">
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <span><a href="tel:9771231999" style="color: rgba(255,255,255,0.7)">+91 9771231999</a></span>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <span><a href="mailto:hr@gkedutech.in" style="color: rgba(255,255,255,0.7)">hr@gkedutech.in</a></span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Footer Copyright -->
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="footer-bottom-content">
+          <div class="copyright">
+            © 2026 GK Edu Tech. All Rights Reserved. Created by <a href="https://Designjoom.in" target="_blank">Designjoom.in</a>
+          </div>
+          <div class="copyright" style="font-size: 0.8rem;">
+            Designed by Antigravity (Advanced Agentic Coding)
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== COURSE PREVIEW MODAL ==================== -->
+  <div class="modal-overlay" id="course-detail-modal">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close-btn" aria-label="Close Modal"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-body" id="modal-card-body">
+        <!-- Content injected dynamically via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== WHATSAPP WIDGET ==================== -->
+  <a href="https://api.whatsapp.com/send?phone=919771231999&text=Hello%2C%20I%20am%20interested%20in%20GK%20Edu%20Tech%20programs%2E%20Can%20I%20know%20more%3F" target="_blank" class="whatsapp-widget" id="whatsapp-chat-button" rel="nofollow">
+    <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+    <span>Need Help? Chat on WhatsApp</span>
+  </a>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-notification-area"></div>
+
+  <!-- JavaScript File -->
+  <script src="app.js"></script>
+</body>
+</html>
